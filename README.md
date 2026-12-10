@@ -41,9 +41,11 @@ Quatre tendances ressortent de ma veille :
 
 Mon avis : pour moi, l'IA est très utile dans les jeux vidéo du côté du code. Elle fait gagner beaucoup de temps aux développeurs, surtout sur les parties les plus pénibles. Les joueurs seraient contents d'avoir des jeux aussi bien travaillés, mais qui sortent plus vite, au lieu d'attendre parfois sept ans.
 
-En revanche, je ne veux pas que l'IA choisisse la direction artistique, ni même qu'elle y participe. C'est surtout Epic Games qui m'inquiète un peu : dans Fortnite, j'ai l'impression que certaines emotes et certains nouveaux personnages sont faits avec l'IA. Ils sont beaux visuellement, mais parfois ils cassent la direction artistique d'origine du jeu, et ça, je n'aime pas. On a l'impression que le studio ne se soucie pas vraiment de son jeu.
+En revanche, je ne veux pas que l'IA choisisse la direction artistique. C'est surtout Epic Games qui m'inquiète un peu : dans Fortnite, j'ai l'impression que certaines emotes et certains nouveaux personnages sont faits avec l'IA. Ils sont beaux visuellement, mais parfois ils cassent la direction artistique d'origine du jeu, et ça, je n'aime pas. On a l'impression que le studio ne se soucie pas vraiment de son jeu.
 
-L'IA devrait donc servir seulement à la partie technique, pour aider à écrire le code et faciliter la production, pas pour trouver des idées. Les fonctionnalités principales d'un jeu doivent rester les mêmes et être pensées par des humains. Pour les visuels, je préfère qu'une personne ou toute une équipe les crée à la main plutôt qu'une IA les génère.
+L'IA devrait donc servir surtout à la partie technique, pour aider à écrire le code et faciliter la production, pas pour trouver des idées. Les fonctionnalités principales d'un jeu doivent rester les mêmes et être pensées par des humains.
+
+Pour les visuels, je pourrais accepter l'IA générative sur certaines tâches, comme les textures ou les couleurs, ou pour gagner du temps sur les modèles 3D. Mais je ne veux pas qu'elle crée de nouveaux personnages ou une nouvelle direction artistique : pour ça, je préfère qu'une personne ou toute une équipe travaille à la main.
 
 ## Les articles en un coup d'œil
 
