@@ -39,6 +39,12 @@ Quatre tendances ressortent de ma veille :
 3. Une technique améliorée. Avec DLSS 5, une partie de l'image affichée est calculée par l'IA, ce qui donne de meilleurs graphismes sur le même matériel.
 4. Des limites et des résistances. Steam doit filtrer un afflux de jeux faits avec l'IA, des jurés refusent de récompenser ces jeux, et un studio a réenregistré des voix avec de vrais comédiens après les critiques des joueurs.
 
+Mon avis : pour moi, l'IA est très utile dans les jeux vidéo du côté du code. Elle fait gagner beaucoup de temps aux développeurs, surtout sur les parties les plus pénibles. Les joueurs seraient contents d'avoir des jeux aussi bien travaillés, mais qui sortent plus vite, au lieu d'attendre parfois sept ans.
+
+En revanche, je ne veux pas que l'IA choisisse la direction artistique, ni même qu'elle y participe. C'est surtout Epic Games qui m'inquiète un peu : dans Fortnite, j'ai l'impression que certaines emotes et certains nouveaux personnages sont faits avec l'IA. Ils sont beaux visuellement, mais parfois ils cassent la direction artistique d'origine du jeu, et ça, je n'aime pas. On a l'impression que le studio ne se soucie pas vraiment de son jeu.
+
+L'IA devrait donc servir seulement à la partie technique, pour aider à écrire le code et faciliter la production, pas pour trouver des idées. Les fonctionnalités principales d'un jeu doivent rester les mêmes et être pensées par des humains. Pour les visuels, je préfère qu'une personne ou toute une équipe les crée à la main plutôt qu'une IA les génère.
+
 ## Les articles en un coup d'œil
 
 Du plus récent au plus ancien. La note est la moyenne des six critères.
